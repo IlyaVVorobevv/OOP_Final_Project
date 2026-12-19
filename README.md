@@ -1,8 +1,5 @@
 # Классификация сортов винограда по составу вина
 
-[![Проверка проекта](https://github.com/IlyaVVorobevv/OOP_Final_Project/actions/workflows/test.yml/badge.svg)](https://github.com/IlyaVVorobevv/OOP_Final_Project/actions/workflows/test.yml)
-
-Итоговый проект по [заданию о паттернах проектирования в ML](https://github.com/lexforfree/oop_pract/blob/main/ml-design-patterns/tasks/final_project.md).
 
 По 13 химическим показателям вина модель определяет один из трёх сортов винограда. Встроенный набор Wine из scikit-learn содержит 178 образцов. Среди признаков есть содержание спирта, магния и яблочной кислоты.
 
